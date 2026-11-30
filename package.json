@@ -1,0 +1,14 @@
+{
+  "name": "gopoint-birrstack-pair",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GoPoints points learning platform — standalone BirrStack Server API backend (pair repo)",
+  "scripts": {
+    "start": "node apps/gopoint/server.mjs",
+    "seed": "node apps/gopoint/seed.mjs",
+    "check": "node --check apps/gopoint/app.mjs && node --check apps/gopoint/server.mjs",
+    "preflight": "node --check apps/gopoint/app.mjs && node --check apps/gopoint/server.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
