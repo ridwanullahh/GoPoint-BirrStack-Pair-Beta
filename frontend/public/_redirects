@@ -1,0 +1,8 @@
+# BismiLLAH — GoPoint CF Pages rewrites (zero-worker static export).
+# Pretty dynamic URLs are rewritten to static view shells that read ?id=.
+# Exact list-page pass-through first (assets/rules precedence safety), then splats.
+/tracks/ /tracks/index.html 200
+/tracks/* /tracks/view/ 200
+/minicourse/* /minicourse/view/ 200
+/learn/* /learn/view/ 200
+/checkout/* /checkout/view/ 200
